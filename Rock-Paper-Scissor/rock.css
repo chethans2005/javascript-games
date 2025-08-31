@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: monospace;
+    font-weight: bold ;
+}
+
+header {
+    background-color:#231145;
+    color: rgb(255, 255, 255);
+    height: 5rem;
+    line-height: 5rem;
+    font-size: x-large;
+}
+
+.choice {
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.choice:hover {
+    cursor: pointer;
+    background-color: rgba(21, 10, 47, 0.8);
+    opacity: 0.8;
+}
+
+img {
+    height: 155px;
+    width: 155px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 3rem;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    gap: 10rem;
+    color:rgb(98, 98, 98);
+    height: 25vh;
+}
+
+#user-Score , #comp-Score {
+    font-size: 4rem;    
+}
+
+.score {
+    background-color: #ffd700; 
+    width : 15vh;
+    height: 8rem; 
+    line-height: 4rem;
+    border-radius: 1rem; 
+    margin-top: 2rem;
+}
+
+.mesgBox {
+    margin-top: 1rem;
+}
+
+#mesg {
+    color: #33194e;
+    font-size: 3rem;
+    display: inline;
+    padding: 1rem;  
+    border-radius: 1rem;  
+}
+
+.result {
+    margin-top: 2rem;
+    height: 5rem;
+    font-size: 3rem;
+    line-height: 5rem;
+}
+
+.hide {
+    display: none;
+}
+
+.player, #user-Score, #comp-Score {
+    border: 1px solid white;
+}
+
+.reset {
+    width: 20vmin;
+    height: 10vmin;
+    font-size: 2rem;
+    border-radius: 1rem;
+    background-color: #391d57;
+    color: white;
+    border:none;
+}
+
+button:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.hideReset {
+    display: none;
+}
